@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Cardápio</title>
+
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/menu.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">DevBurger</div>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Cardápio</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="menu-container">
+
+    <h1>Cardápio</h1>
+
+    <div class="filters">
+      <button onclick="filterItems('all')">Todos</button>
+      <button onclick="filterItems('burger')">Hambúrguer</button>
+      <button onclick="filterItems('drink')">Bebidas</button>
+    </div>
+
+    <section class="cards">
+
+      <article class="card burger">
+        <h2>Dev Bacon</h2>
+        <p>R$ 32,90</p>
+      </article>
+
+      <article class="card drink">
+        <h2>Coca-Cola</h2>
+        <p>R$ 8,00</p>
+      </article>
+
+    </section>
+
+  </main>
+
+  <script src="./js/menu.js"></script>
+
+</body>
+</html>

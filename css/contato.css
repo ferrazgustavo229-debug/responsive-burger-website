@@ -1,0 +1,26 @@
+.contact {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  width: 100%;
+  max-width: 500px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  padding: 20px;
+}
+
+input,
+textarea,
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+}
